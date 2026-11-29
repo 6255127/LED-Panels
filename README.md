@@ -10,6 +10,35 @@ Everything is wired in one chain:
 - I feed extra 12V in at panel 1 and panel 8 so the far panels don't go dim
 - A small buck converter turns 12V into 5V for the ESP32
 - A level shifter fixes the 3.3V data signal so the LEDs read it properly
+- 
+## 3D design
+Each panel has two parts:
+- **Base:** holds the LED strip along the inside walls and has small notches on the edges for the wires between panels
+- **Cover:** a thin lid that spreads the light. Print it in white or translucent PLA
+Print the base in any colour. About 19 g for the base and 15 g for the cover at 15% infill. The STEP files are in the repo, so you can open them in any CAD program and change the size.
+ 
+<img width="675" height="555" alt="Screenshot 2026-11-28 103304" src="https://github.com/user-attachments/assets/cb5f1092-e2c0-4e83-8788-2868af15b5bc" />
+<img width="741" height="648" alt="Screenshot 2026-11-28 103245" src="https://github.com/user-attachments/assets/7048aab3-deba-4023-805a-40cfa065be73" />
+<img width="848" height="650" alt="Screenshot 2026-11-28 111017" src="https://github.com/user-attachments/assets/81ca3696-f84d-432d-99de-47115f66802d" />
+
+## PCB
+One small controller board (about 90 x 45 mm, 2 layers) does all the electronics:
+- ESP32-C3 Super Mini sits in female headers, so it can be swapped
+- 74AHCT125 level shifter plus a 330 ohm resistor on the data line
+- Mini360 buck converter for 12V to 5V (set it to 5.0V first)
+- 1N5819 diode so USB and the buck don't fight each other
+- 5A fuse and a 1000 uF capacitor on the 12V input
+- Connectors: screw terminal for 12V in, a 4 pin plug to panel 1 (12V, GND, data, backup data), and two 2 pin plugs for extra power feeds
+The data pin is GPIO3. Keep the data wire short and the 12V traces thick.
+
+<img width="1075" height="481" alt="Screenshot 2026-11-28 130719" src="https://github.com/user-attachments/assets/4c0a576b-23c6-4be3-9bd4-5d307362de55" />
+<img width="1254" height="601" alt="Screenshot 2026-11-28 130941" src="https://github.com/user-attachments/assets/80df9764-75b6-4efa-9fb5-4b828ff1f85e" />
+<img width="1477" height="787" alt="Screenshot 2026-11-28 133104" src="https://github.com/user-attachments/assets/c973991b-d787-4ccf-9a55-787e460d7bc2" />
+<img width="583" height="374" alt="Screenshot 2026-11-28 203638" src="https://github.com/user-attachments/assets/b01672ea-35c5-4a3f-b16a-61d80d12bc6d" />
+
+## Firmware
+I'm running WLED on the ESP32-C3, so there's no custom code to compile. You flash it from the browser, add your wifi and set the LED options (steps are below). It gives you the phone app, effects, presets and segments out of the box. Later I want to write my own firmware with panel-to-panel effects and monitor sync.
+<img width="1322" height="944" alt="Screenshot 2026-11-29 085944" src="https://github.com/user-attachments/assets/d09fa360-81fa-4820-a05b-74e93609ec24" />
 
 ## Numbers
 - Panel side: 12 cm
