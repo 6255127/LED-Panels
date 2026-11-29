@@ -1,0 +1,29 @@
+Name,Quantity,Link,Cost each (USD),Total cost (USD)
+3D printed panels (14 panels PLA in grams),462,https://www.aliexpress.com/wholesale?SearchText=PLA+filament+1kg,0.165,76.23
+ESP32-C3 Super Mini,1,https://www.aliexpress.com/wholesale?SearchText=ESP32-C3+Super+Mini,3,3
+WS2815 12V LED strip 60/m (meters; 5 m + 1 m spare),6,https://www.aliexpress.com/wholesale?SearchText=WS2815+12V+60led+strip,3.7,22.2
+Mini360 buck converter,1,https://www.aliexpress.com/wholesale?SearchText=Mini360+buck+converter,1,1
+Fuse 5A + holder,1,https://www.aliexpress.com/wholesale?SearchText=5A+fuse+holder,1,1
+Polyfuse 2A hold,2,https://www.aliexpress.com/wholesale?SearchText=PPTC+polyfuse+2A+16V,1,2
+74AHCT125 level shifter,1,https://www.aliexpress.com/wholesale?SearchText=74AHCT125+DIP14,1,1
+DIP-14 socket,1,https://www.aliexpress.com/wholesale?SearchText=DIP-14+IC+socket,0.2,0.2
+1N5819 Schottky diode,1,https://www.aliexpress.com/wholesale?SearchText=1N5819+diode,0.2,0.2
+5.1V zener diode,1,https://www.aliexpress.com/wholesale?SearchText=5.1V+zener+diode,0.2,0.2
+1000uF 25V capacitor,1,https://www.aliexpress.com/wholesale?SearchText=1000uF+25V+capacitor,0.5,0.5
+100nF ceramic capacitor,1,https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor,0.1,0.1
+10uF capacitor,2,https://www.aliexpress.com/wholesale?SearchText=10uF+capacitor,0.2,0.4
+330 ohm resistor,1,https://www.aliexpress.com/wholesale?SearchText=330+ohm+resistor,0.1,0.1
+2x8 female headers,2,https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+8+pin,0.25,0.5
+Screw terminal 2 pin (12V in),1,https://www.aliexpress.com/wholesale?SearchText=5.08mm+screw+terminal+2+pin,0.5,0.5
+JST-XH 4 pin (panel 1 cable),1,https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+connector,0.3,0.3
+JST-XH 2 pin (injection),2,https://www.aliexpress.com/wholesale?SearchText=JST-XH+2+pin+connector,0.15,0.3
+PCB 2 layer,1,https://jlcpcb.com/,5,5
+M3 screws and spacers,4,https://www.aliexpress.com/wholesale?SearchText=M3+screws+standoff+kit,0.25,1
+JST-XH 4 pin link pairs (panel to panel),13,https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+plug+socket+wire,0.3,3.9
+22 AWG wire set,1,https://www.aliexpress.com/wholesale?SearchText=22AWG+silicone+wire+kit,3,3
+12V 10A power supply,1,https://www.aliexpress.com/wholesale?SearchText=12V+10A+power+supply,12,12
+18 AWG red/black wire,1,https://www.aliexpress.com/wholesale?SearchText=18AWG+silicone+wire+red+black,3,3
+Mains lead with plug,1,https://www.aliexpress.com/wholesale?SearchText=power+cable+figure+8,2,2
+Heat shrink pack,1,https://www.aliexpress.com/wholesale?SearchText=heat+shrink+tubing+kit,2,2
+,,,,
+TOTAL,,,,141.63
