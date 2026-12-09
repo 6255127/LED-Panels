@@ -3,7 +3,7 @@ title: "LED Panels"
 github: "https://github.com/6255127/LED-Panels"
 description: "Expandable LED panels"
 created_at: "2026-11-28"
-total_time: "3h 30m"
+total_time: "5h 30m"
 ---
 
 # November 28, 2026: PCB
@@ -43,3 +43,13 @@ for the firmware part i would be using wled as it is easy to use and expand and 
 
 **Total time spent: 30m**
 
+# December 8, 2026: PCB Case
+<!-- fabricate:entry 5527 -->
+
+Made the case for the PCB and then added d a diffuser but i could don't find any 3d model for my led strip.
+I fixed the PCB too power lines are thicker now from 3mm to 4mm and on both sides now
+![](https://fabricate.hackclub-assets.com/53df7dcc8659542a10e915b45261a44f7255c7d3e086dfc9761d11323916eadb/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/669d3445fda449fa45c1f205f820d0d2614c7193cb113b6302bb727ed862ce33/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/d21623ef7762aaa85b8dcc9c164d6ddf0c36a7e0244ebaa5191b09759daa91ac/image-png/Screenshot%202026-12-09%20061151.png)
+
+**Total time spent: 2h**
