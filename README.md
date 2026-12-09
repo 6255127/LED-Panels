@@ -20,7 +20,8 @@ Print the base in any colour. About 19 g for the base and 15 g for the cover at 
 <img width="675" height="555" alt="Screenshot 2026-11-28 103304" src="https://github.com/user-attachments/assets/cb5f1092-e2c0-4e83-8788-2868af15b5bc" />
 <img width="741" height="648" alt="Screenshot 2026-11-28 103245" src="https://github.com/user-attachments/assets/7048aab3-deba-4023-805a-40cfa065be73" />
 <img width="848" height="650" alt="Screenshot 2026-11-28 111017" src="https://github.com/user-attachments/assets/81ca3696-f84d-432d-99de-47115f66802d" />
-
+Project view link:
+https://cad.onshape.com/documents/d6b51711702c9699a9089e0e/w/02f1139657e9858398df072a/e/9f3d8ac1a03deac5e002176d?renderMode=0&uiState=6b18ca53991fa09a9a65ff8a
 ## PCB
 One small controller board (about 90 x 45 mm, 2 layers) does all the electronics:
 - ESP32-C3 Super Mini sits in female headers, so it can be swapped
