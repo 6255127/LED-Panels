@@ -45,7 +45,7 @@ I'm running WLED on the ESP32-C3, so there's no custom code to compile. You flas
 ## Numbers
 - Panel side: 12 cm
 - LEDs per panel: 21 (WS2815, 12V)
-- Total: 10 panels, 310 LEDs
+- Total: 6 panels, 126 LEDs
 - Power: 12V 10A supply, limited to 6A in WLED
 - Each panel is about 45 g of PLA
 
@@ -67,11 +67,6 @@ Parts list is in `BOM_USD_all.csv`.
 4. In LED settings use: WS281x, colour order GRB, GPIO 3, length 294, max current 6000 mA.
 5. Make one segment per panel, 21 LEDs each.
 
-## Be careful
-- Check the buck is at 5.0V before connecting the ESP32
-- Use a fuse on the 12V input
-- Check polarity on every plug, a reversed one kills LEDs
-- Leave the current limit on
 
 
 ## Files
