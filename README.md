@@ -37,7 +37,6 @@ The data pin is GPIO3. Keep the data wire short and the 12V traces thick.
 
 <img width="1075" height="481" alt="Screenshot 2026-11-28 130719" src="https://github.com/user-attachments/assets/4c0a576b-23c6-4be3-9bd4-5d307362de55" />
 <img width="1254" height="601" alt="Screenshot 2026-11-28 130941" src="https://github.com/user-attachments/assets/80df9764-75b6-4efa-9fb5-4b828ff1f85e" />
-<img width="1477" height="787" alt="Screenshot 2026-11-28 133104" src="https://github.com/user-attachments/assets/c973991b-d787-4ccf-9a55-787e460d7bc2" />
 <img width="1377" height="661" alt="Screenshot 2026-12-24 080803" src="https://github.com/user-attachments/assets/42032776-bee4-4ad3-b98e-8d2ff2868b6e" />
 <img width="989" height="525" alt="Screenshot 2026-12-24 121530" src="https://github.com/user-attachments/assets/f82caec7-ec5b-41f2-9dc2-e75889e884ea" />
 
@@ -74,7 +73,34 @@ Parts list is in `BOM_USD_all.csv`.
 4. In LED settings use: WS281x, colour order GRB, GPIO 3, length 294, max current 6000 mA.
 5. Make one segment per panel, 21 LEDs each.
 
-
+## BOM 
+| Name | Quantity | Link | Cost each (USD) | Total cost (USD) |
+|---|---:|---|---:|---:|
+| 3D printed panels + PCB case + shipping (6 panels PLA in grams) | 40 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=PLA+filament+1kg) | 0.05 | 20.00 |
+| ESP32-C3 Super Mini | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=ESP32-C3+Super+Mini) | 12.00 | 12.00 |
+| WS2815 12V LED strip 60/m (4 meters) | 4 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=WS2815+12V+60led+strip) | 4.25 | 17.00 |
+| Mini360 buck converter | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=Mini360+buck+converter) | 4.00 | 4.00 |
+| Fuse 5A + holder | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=5A+fuse+holder) | 1.00 | 1.00 |
+| Polyfuse 2A hold | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=PPTC+polyfuse+2A+16V) | 1.00 | 2.00 |
+| 74AHCT125 level shifter | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=74AHCT125+DIP14) | 1.00 | 1.00 |
+| DIP-14 socket | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=DIP-14+IC+socket) | 0.00 | 0.00 |
+| 1N5819 Schottky diode | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=1N5819+diode) | 0.20 | 0.20 |
+| 5.1V zener diode | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=5.1V+zener+diode) | 0.20 | 0.20 |
+| 1000uF 25V capacitor | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=1000uF+25V+capacitor) | 0.50 | 0.50 |
+| 100nF ceramic capacitor | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) | 0.10 | 0.10 |
+| 10uF capacitor | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=10uF+capacitor) | 0.20 | 0.40 |
+| 330 ohm resistor | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=330+ohm+resistor) | 0.00 | 0.00 |
+| 2x8 female headers | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+8+pin) | 0.00 | 0.00 |
+| Screw terminal 2 pin (12V in) | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=5.08mm+screw+terminal+2+pin) | 0.00 | 0.00 |
+| JST-XH 4 pin (panel 1 cable) | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+connector) | 0.30 | 0.30 |
+| JST-XH 2 pin (injection) | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST-XH+2+pin+connector) | 0.15 | 0.30 |
+| PCB 2 layer | 1 | [JLCPCB](https://jlcpcb.com/) | 15.00 | 15.00 |
+| M3 screws and spacers | 4 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=M3+screws+standoff+kit) | 0.00 | 0.00 |
+| JST-XH 4 pin link pairs (panel to panel) | 13 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+plug+socket+wire) | 0.30 | 3.90 |
+| 22 AWG wire set | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=22AWG+silicone+wire+kit) | 0.00 | 0.00 |
+| 12V 10A power supply | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=12V+10A+power+supply) | 0.00 | 0.00 |
+| 18 AWG red/black wire | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=18AWG+silicone+wire+red+black) | 0.00 | 0.00 |
+| **TOTAL** | | | | **77.90** |
 
 ## Files
 - `software.md` - the software side, short
