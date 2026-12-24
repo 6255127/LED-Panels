@@ -3,7 +3,7 @@ title: "LED Panels"
 github: "https://github.com/6255127/LED-Panels"
 description: "Expandable LED panels"
 created_at: "2026-11-28"
-total_time: "5h 30m"
+total_time: "9h 30m"
 ---
 
 # November 28, 2026: PCB
@@ -53,3 +53,21 @@ I fixed the PCB too power lines are thicker now from 3mm to 4mm and on both side
 ![](https://fabricate.hackclub-assets.com/d21623ef7762aaa85b8dcc9c164d6ddf0c36a7e0244ebaa5191b09759daa91ac/image-png/Screenshot%202026-12-09%20061151.png)
 
 **Total time spent: 2h**
+
+# December 24, 2026: Fixes
+<!-- fabricate:entry 7614 -->
+
+I made some fixes starting with having  proper case for the . I made support for the pcb to rest on so none of the pins interfere with the base and then added 3d model for the leds
+![](https://fabricate.hackclub-assets.com/392ff8318efc87e27638eba9142e696e2344a9d38baa13695861a79017ccf222/image-png/Screenshot%202026-12-24%20115322.png)
+
+> NOTE
+> the model is not the exact same as the strip i am using but its close enough having 4 pins and it doe block the opening for the next panel but when i am building the panel i can adjust for it and its not possible to show in cad bcz strip is not flexible in cad.
+
+Then i added 3d models for the buck module and es32 in the pcb step and final step
+![](https://fabricate.hackclub-assets.com/136c7edbc82842912b58015c146fb42fcdc7213f394b1500a2e0e03f2261e96e/image-png/image.png)
+There is no cut-out for the esp32 usb c bcz its not needed and i just have to upload wled firmware once and then everything would be online and pcb case has a cut-out on the bottom left its for power in and i will directly soldre them to the pcb. IN the the step files there are jxt connect but i wont use them bcz they have  limit of 2A so thy are just as place holders and it might look like they are obstructing but in the actual build it wont matter
+Lastly i made the circuit diagram for my project
+![](https://fabricate.hackclub-assets.com/568f15e482bca622e84058e3c94572ef515169b5c1e593befe93d761c9a1dba7/image-png/Screenshot%202026-12-24%20124624.png)
+I know its kinda hideous but that's the best i could do 😭
+
+**Total time spent: 4h**
