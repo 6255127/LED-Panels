@@ -1,4 +1,6 @@
 # Triangle LED Panels
+<img width="1070" height="745" alt="Screenshot 2026-12-24 115322" src="https://github.com/user-attachments/assets/6bfd1ccc-89e8-4d34-92f0-36afaa1640d9" />
+
 I always wanted to ahev Nnaoleaf aurora panels but they are absurdly expensive  so i decide to create y own version which woul dbe cheaper and esier to expand and ideally costing 4 to 5 USD per panel
 
 ## How it works
@@ -36,11 +38,16 @@ The data pin is GPIO3. Keep the data wire short and the 12V traces thick.
 <img width="1075" height="481" alt="Screenshot 2026-11-28 130719" src="https://github.com/user-attachments/assets/4c0a576b-23c6-4be3-9bd4-5d307362de55" />
 <img width="1254" height="601" alt="Screenshot 2026-11-28 130941" src="https://github.com/user-attachments/assets/80df9764-75b6-4efa-9fb5-4b828ff1f85e" />
 <img width="1477" height="787" alt="Screenshot 2026-11-28 133104" src="https://github.com/user-attachments/assets/c973991b-d787-4ccf-9a55-787e460d7bc2" />
-<img width="583" height="374" alt="Screenshot 2026-11-28 203638" src="https://github.com/user-attachments/assets/b01672ea-35c5-4a3f-b16a-61d80d12bc6d" />
+<img width="1377" height="661" alt="Screenshot 2026-12-24 080803" src="https://github.com/user-attachments/assets/42032776-bee4-4ad3-b98e-8d2ff2868b6e" />
+<img width="989" height="525" alt="Screenshot 2026-12-24 121530" src="https://github.com/user-attachments/assets/f82caec7-ec5b-41f2-9dc2-e75889e884ea" />
+
 
 ## Firmware
 I'm running WLED on the ESP32-C3, so there's no custom code to compile. You flash it from the browser, add your wifi and set the LED options (steps are below). It gives you the phone app, effects, presets and segments out of the box. Later I want to write my own firmware with panel-to-panel effects and monitor sync.
 <img width="1322" height="944" alt="Screenshot 2026-11-29 085944" src="https://github.com/user-attachments/assets/d09fa360-81fa-4820-a05b-74e93609ec24" />
+
+## Circuit Diagram
+<img width="1074" height="796" alt="Screenshot 2026-12-24 124624" src="https://github.com/user-attachments/assets/ede76804-d256-4c2a-848e-d095e2878a1b" />
 
 ## Numbers
 - Panel side: 12 cm
