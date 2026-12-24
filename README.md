@@ -74,34 +74,34 @@ Parts list is in `BOM_USD_all.csv`.
 5. Make one segment per panel, 21 LEDs each.
 
 ## BOM 
-| Name | Quantity | Link | Cost each (USD) | Total cost (USD) |
-|---|---:|---|---:|---:|
-| 3D printed panels + PCB case + shipping (6 panels PLA in grams) | 40 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=PLA+filament+1kg) | 0.05 | 20.00 |
-| ESP32-C3 Super Mini | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=ESP32-C3+Super+Mini) | 12.00 | 12.00 |
-| WS2815 12V LED strip 60/m (4 meters) | 4 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=WS2815+12V+60led+strip) | 4.25 | 17.00 |
-| Mini360 buck converter | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=Mini360+buck+converter) | 4.00 | 4.00 |
-| Fuse 5A + holder | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=5A+fuse+holder) | 1.00 | 1.00 |
-| Polyfuse 2A hold | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=PPTC+polyfuse+2A+16V) | 1.00 | 2.00 |
-| 74AHCT125 level shifter | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=74AHCT125+DIP14) | 1.00 | 1.00 |
-| DIP-14 socket | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=DIP-14+IC+socket) | 0.00 | 0.00 |
-| 1N5819 Schottky diode | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=1N5819+diode) | 0.20 | 0.20 |
-| 5.1V zener diode | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=5.1V+zener+diode) | 0.20 | 0.20 |
-| 1000uF 25V capacitor | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=1000uF+25V+capacitor) | 0.50 | 0.50 |
-| 100nF ceramic capacitor | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) | 0.10 | 0.10 |
-| 10uF capacitor | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=10uF+capacitor) | 0.20 | 0.40 |
-| 330 ohm resistor | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=330+ohm+resistor) | 0.00 | 0.00 |
-| 2x8 female headers | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+8+pin) | 0.00 | 0.00 |
-| Screw terminal 2 pin (12V in) | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=5.08mm+screw+terminal+2+pin) | 0.00 | 0.00 |
-| JST-XH 4 pin (panel 1 cable) | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+connector) | 0.30 | 0.30 |
-| JST-XH 2 pin (injection) | 2 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST-XH+2+pin+connector) | 0.15 | 0.30 |
-| PCB 2 layer | 1 | [JLCPCB](https://jlcpcb.com/) | 15.00 | 15.00 |
-| M3 screws and spacers | 4 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=M3+screws+standoff+kit) | 0.00 | 0.00 |
-| JST-XH 4 pin link pairs (panel to panel) | 13 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+plug+socket+wire) | 0.30 | 3.90 |
-| 22 AWG wire set | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=22AWG+silicone+wire+kit) | 0.00 | 0.00 |
-| 12V 10A power supply | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=12V+10A+power+supply) | 0.00 | 0.00 |
-| 18 AWG red/black wire | 1 | [AliExpress](https://www.aliexpress.com/wholesale?SearchText=18AWG+silicone+wire+red+black) | 0.00 | 0.00 |
-| **TOTAL** | | | | **77.90** |
+| Name | Quantity | Link | Cost each (USD) | Total cost (USD) | Ownership |
+|---|---:|---|---:|---:|---|
+| 3D printed panels +pcb case + shipping (6 panels PLA in grams) | 40 | [PLA filament](https://www.aliexpress.com/wholesale?SearchText=PLA+filament+1kg) | 0.05 | 20 | NO |
+| ESP32-C3 Super Mini | 1 | [ESP32-C3](https://www.aliexpress.com/wholesale?SearchText=ESP32-C3+Super+Mini) | 12 | 12 | NO |
+| WS2815 12V LED strip 60/m 4(meters) | 4 | [LED strip](https://www.aliexpress.com/wholesale?SearchText=WS2815+12V+60led+strip) | 4.25 | 17 | NO |
+| Mini360 buck converter | 1 | [Mini360](https://www.aliexpress.com/wholesale?SearchText=Mini360+buck+converter) | 4 | 4 | NO |
+| Fuse 5A + holder | 1 | [Fuse](https://www.aliexpress.com/wholesale?SearchText=5A+fuse+holder) | 1 | 1 | NO |
+| Polyfuse 2A hold | 2 | [Polyfuse](https://www.aliexpress.com/wholesale?SearchText=PPTC+polyfuse+2A+16V) | 1 | 2 | NO |
+| 74AHCT125 level shifter | 1 | [Level shifter](https://www.aliexpress.com/wholesale?SearchText=74AHCT125+DIP14) | 1 | 1 | NO |
+| DIP-14 socket | 1 | [DIP-14 socket](https://www.aliexpress.com/wholesale?SearchText=DIP-14+IC+socket) | 0 | 0 | YES |
+| 1N5819 Schottky diode | 1 | [Diode](https://www.aliexpress.com/wholesale?SearchText=1N5819+diode) | 0.2 | 0.2 | NO |
+| 5.1V zener diode | 1 | [Zener diode](https://www.aliexpress.com/wholesale?SearchText=5.1V+zener+diode) | 0.2 | 0.2 | NO |
+| 1000uF 25V capacitor | 1 | [Capacitor](https://www.aliexpress.com/wholesale?SearchText=1000uF+25V+capacitor) | 0.5 | 0.5 | NO |
+| 100nF ceramic capacitor | 1 | [Capacitor](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) | 0.1 | 0.1 | NO |
+| 10uF capacitor | 2 | [Capacitor](https://www.aliexpress.com/wholesale?SearchText=10uF+capacitor) | 0.2 | 0.4 | NO |
+| 330 ohm resistor | 1 | [Resistor](https://www.aliexpress.com/wholesale?SearchText=330+ohm+resistor) | 0 | 0 | YES |
+| 2x8 female headers | 2 | [Female headers](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+8+pin) | 0 | 0 | YES |
+| Screw terminal 2 pin (12V in) | 1 | [Screw terminal](https://www.aliexpress.com/wholesale?SearchText=5.08mm+screw+terminal+2+pin) | 0 | 0 | YES |
+| JST-XH 4 pin (panel 1 cable) | 1 | [JST-XH 4 pin](https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+connector) | 0.3 | 0.3 | NO |
+| JST-XH 2 pin (injection) | 2 | [JST-XH 2 pin](https://www.aliexpress.com/wholesale?SearchText=JST-XH+2+pin+connector) | 0.15 | 0.3 | NO |
+| PCB 2 layer | 1 | [JLCPCB](https://jlcpcb.com/) | 15 | 15 | NO |
+| M3 screws and spacers | 4 | [Screws and spacers](https://www.aliexpress.com/wholesale?SearchText=M3+screws+standoff+kit) | 0 | 0 | YES |
+| JST-XH 4 pin link pairs (panel to panel) | 13 | [Link pairs](https://www.aliexpress.com/wholesale?SearchText=JST-XH+4+pin+plug+socket+wire) | 0.3 | 3.9 | NO |
+| 22 AWG wire set | 1 | [Wire set](https://www.aliexpress.com/wholesale?SearchText=22AWG+silicone+wire+kit) | 0 | 0 | YES |
+| 12V 10A power supply | 1 | [Power supply](https://www.aliexpress.com/wholesale?SearchText=12V+10A+power+supply) | 0 | 0 | YES |
+| 18 AWG red/black wire | 1 | [18 AWG wire](https://www.aliexpress.com/wholesale?SearchText=18AWG+silicone+wire+red+black) | 0 | 0 | YES |
 
+**TOTAL: $77.90 USD**
 ## Files
 - `software.md` - the software side, short
 - `firmware_process.md` - how I flashed it
